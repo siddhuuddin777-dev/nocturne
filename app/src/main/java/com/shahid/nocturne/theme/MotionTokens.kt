@@ -2,9 +2,11 @@ package com.shahid.nocturne.theme
 
 import androidx.compose.animation.core.AnimationSpec
 import androidx.compose.animation.core.CubicBezierEasing
+import androidx.compose.animation.core.FiniteAnimationSpec
 import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.IntOffset
 
 /**
@@ -47,13 +49,13 @@ object MotionTokens {
     )
 
     // Scrubber thickness morph on touch/drag
-    val ScrubberSpring: AnimationSpec<Float> = spring(
+    val ScrubberDpSpring: FiniteAnimationSpec<Dp> = spring(
         dampingRatio = 0.70f,
         stiffness = 620f,
     )
 
     // Cross-fade for album art / lyrics toggle
-    fun <T> artLyricsFadeSpec(durationMs: Int = 320): AnimationSpec<T> = tween(
+    fun <T> artLyricsFadeSpec(durationMs: Int = 320): FiniteAnimationSpec<T> = tween(
         durationMillis = durationMs,
         easing = FluidEase,
     )

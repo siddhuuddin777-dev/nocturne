@@ -215,7 +215,8 @@ fun NocturneRoot(
             modifier = Modifier
                 .align(Alignment.TopCenter)
                 .statusBarsPadding()
-                .padding(top = 12.dp, horizontal = 24.dp),
+                .padding(horizontal = 24.dp)
+                .padding(top = 12.dp),
         ) {
             Box(
                 modifier = Modifier

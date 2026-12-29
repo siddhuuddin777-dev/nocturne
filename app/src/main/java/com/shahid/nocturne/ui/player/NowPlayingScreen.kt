@@ -242,8 +242,8 @@ fun NowPlayingScreen(
             AnimatedContent(
                 targetState = showLyrics,
                 transitionSpec = {
-                    (fadeIn(MotionTokens.artLyricsFadeSpec(300)) + scaleIn(initialScale = 0.94f)) togetherWith
-                        (fadeOut(MotionTokens.artLyricsFadeSpec(220)) + scaleOut(targetScale = 0.96f))
+                    (fadeIn(MotionTokens.artLyricsFadeSpec<Float>(300)) + scaleIn(initialScale = 0.94f)) togetherWith
+                        (fadeOut(MotionTokens.artLyricsFadeSpec<Float>(220)) + scaleOut(targetScale = 0.96f))
                 },
                 label = "artworkLyricsMorph",
             ) { showingLyrics ->
@@ -586,7 +586,7 @@ private fun SlimLuminousScrubber(
 
     val trackHeight by animateDpAsState(
         targetValue = if (dragging) 9.dp else 4.dp,
-        animationSpec = MotionTokens.ScrubberSpring,
+        animationSpec = MotionTokens.ScrubberDpSpring,
         label = "scrubberHeight",
     )
 
