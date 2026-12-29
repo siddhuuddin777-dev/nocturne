@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Nocturne</string>
+    <string name="download_channel_name">Downloads</string>
+    <string name="download_channel_desc">Offline track downloads saved to Music/Nocturne</string>
+    <string name="playback_channel_name">Now Playing</string>
+</resources>
